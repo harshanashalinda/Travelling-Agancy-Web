@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Ceylon Horizons</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-leaf me-2"></i>Ceylon Horizons</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations & Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary text-white ms-2 px-4 active" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container my-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Get In Touch</h2>
+            <p class="text-muted">Ready to plan your dream holiday? Fill out the form below.</p>
+        </div>
+
+        <div class="row">
+            <!-- Contact Info -->
+            <div class="col-lg-5 mb-4">
+                <div class="card bg-primary text-white h-100 p-4">
+                    <div class="card-body">
+                        <h3 class="fw-bold mb-4">Contact Information</h3>
+                        <div class="d-flex align-items-center mb-4">
+                            <i class="fas fa-map-marker-alt fa-2x me-3 text-warning"></i>
+                            <div>
+                                <h6 class="fw-bold mb-0">Address</h6>
+                                <p class="mb-0">No. 125, Galle Road, Colombo 03, Sri Lanka</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-4">
+                            <i class="fas fa-phone-alt fa-2x me-3 text-warning"></i>
+                            <div>
+                                <h6 class="fw-bold mb-0">Phone</h6>
+                                <p class="mb-0">+94 11 234 5678</p>
+                                <p class="mb-0">+94 77 123 4567 (WhatsApp)</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-4">
+                            <i class="fas fa-envelope fa-2x me-3 text-warning"></i>
+                            <div>
+                                <h6 class="fw-bold mb-0">Email</h6>
+                                <p class="mb-0">hello@ceylonhorizons.lk</p>
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <h6 class="fw-bold">Follow Us</h6>
+                            <div class="fs-4">
+                                <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                                <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="col-lg-7">
+                <div class="card shadow-sm p-4">
+                    <h4 class="mb-4">Send us a Message</h4>
+                    <form onsubmit="handleForm(event)">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Your Name</label>
+                                <input type="text" class="form-control" placeholder="John Doe" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Interested Package (Optional)</label>
+                            <select class="form-select">
+                                <option selected>Select a package...</option>
+                                <option>Sigiriya & Cultural Triangle</option>
+                                <option>Ella & Hill Country</option>
+                                <option>Yala Wildlife Safari</option>
+                                <option>Custom Tour</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" rows="5" placeholder="Tell us about your travel dates and preferences..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-0 text-white">&copy; 2025 Ceylon Horizons. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
